@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <EditText
+        android:id="@+id/surfaceMaison"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Surface en m²"
+        android:inputType="number"
+        android:layout_marginBottom="12dp"
+        tools:ignore="HardcodedText" />
+
+    <EditText
+        android:id="@+id/nbPieces"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre de pièces"
+        android:inputType="number"
+        android:layout_marginBottom="12dp"
+        tools:ignore="HardcodedText" />
+
+    <CheckBox
+        android:id="@+id/piscineCheck"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Piscine"
+        android:layout_marginBottom="16dp"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/btnCalcul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calculer"
+        android:layout_marginBottom="20dp"
+        tools:ignore="HardcodedText" />
+
+    <TextView
+        android:id="@+id/txtResultat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:text="Résultat"
+        tools:ignore="HardcodedText" />
+
+</LinearLayout>
